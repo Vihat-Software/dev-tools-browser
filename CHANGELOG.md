@@ -5,7 +5,32 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.35.7]
+
+### Added
+
+- New **My IP** quick action (or type `detect:ip`): shows your public IPv4 and IPv6, plus approximate location (country, city, coordinates with a map link), ISP/ASN and timezone, all copyable.
+
+### Changed
+
+- `detect:tech-stacks` and `detect:ip` results get a reload button next to the input's clear button.
+- "Detect tech stacks" moved from the popup header into the quick actions row under the input.
+
+## [1.35.6]
+
+### Added
+
+- Markdown viewer now opens `.mdx` files: JSX components show as labelled boxes (components that aren't imported are flagged "unresolved"), `<Kbd>` renders as a key, `{expressions}` show as chips, and import/export lines are hidden.
+
+### Changed
+
+- Markdown viewer: front matter now shows as an accent card (like the GitHub alerts) with monospace keys, and lists read as comma-separated values.
+
+## [1.35.5]
+
+### Changed
+
+- Markdown viewer: new Print button (and Ctrl/Cmd+P) prints or saves the whole preview as PDF, named after the document title, with cleaner page breaks (headings stay with their text; code blocks, tables and quotes aren't split).
 
 ## [1.35.4]
 
