@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+## [1.35.4]
+
+### Changed
+
+- Edit mode: the left editor is now labeled "Editor" and the preview on the right no longer repeats a Source tab (Markdown, SVG, Lottie).
+- Markdown viewer: the outline panel now adapts to the window width — narrower on small windows and hidden on very narrow ones, so the preview is no longer squeezed. The Outline checkbox is now remembered.
+
 ## [1.35.3]
 
 ### Fixed
