@@ -5,6 +5,41 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.35.12]
+
+### Fixed
+
+- Web storage: opening an entry in the viewer no longer forgets the dialog — it reappears when you reopen the popup.
+
+## [1.35.11]
+
+### Changed
+
+- Web storage list: every entry now has Copy and Open in viewer buttons next to the expand arrow, and the expanded JSON no longer repeats its own header.
+
+## [1.35.10]
+
+### Fixed
+
+- Date and UUID previews: the relative time now keeps updating every second instead of stopping after the first change.
+
+## [1.35.9]
+
+### Added
+
+- Tech stack detector: now also detects React Router, Waku, TanStack, nuqs, Zod, PixiJS, Prism, Turbopack, Cypress, Glean, Databuddy, Gravatar, Google Sign-In and OneTrust.
+
+### Fixed
+
+- Tech stack detector: black/dark logos (Next.js, X, Mapbox GL, Socket.IO, Three.js, Zendesk, …) are no longer invisible on the dark theme.
+
+## [1.35.8]
+
+### Fixed
+
+- Viewer: the Formatter and Compare buttons are now hidden for files too large to hand off (over 2 MB) instead of opening an empty tool.
+- Viewer: the Edit button now only appears for files with a real preview (Markdown, SVG, Lottie) — other types just showed two identical editors side by side.
+
 ## [1.35.7]
 
 ### Added
