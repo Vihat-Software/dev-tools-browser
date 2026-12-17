@@ -5,6 +5,36 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.37.0]
+
+### Added
+
+- Popup: new Page assets button lists the images, SVGs, icons, videos and links on the current tab — preview in a grid, jump to an item on the page, download one or zip the selected (or all), and copy URLs.
+
+### Changed
+
+- Full-size popup dialogs now fill the whole popup edge to edge, with a taller header.
+
+## [1.36.4]
+
+### Fixed
+
+- Markdown viewer: in-page links like `[§1](#heading)` now scroll to the heading instead of navigating away and losing the viewer state; links to other files (e.g. `[x](other.md)`) now open in the tab instead of reloading inside the viewer frame.
+
+## [1.36.3]
+
+### Added
+
+- XML viewer: sitemap.xml and sitemap index files open in a new Preview tab — a filterable list of URLs with last-modified, priority and change frequency, plus Copy, CSV and JSON export.
+- 2FA codes: hovering a code shows a "Click to copy" tooltip.
+
+## [1.36.2]
+
+### Added
+
+- 2FA codes: each key shows its platform's logo (Google, GitHub, Microsoft, Amazon, AWS, Apple, Facebook, X, Discord, Dropbox, Cloudflare, GitLab) beside its code, with a letter fallback for other names.
+- 2FA codes: the Add key dialog suggests common platforms — tap one to fill in the key name.
+
 ## [1.36.1]
 
 ### Changed
