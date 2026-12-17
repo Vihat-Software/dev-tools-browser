@@ -23,8 +23,8 @@ To use it on local files (`file://…`), also enable **Allow access to file URLs
 
 Open a raw file in the browser and it's replaced by a rich viewer with syntax highlighting, search, themes, word wrap / minimap / font-size controls, a distraction-free Focus mode, and an **Edit mode** with live preview.
 
-| Viewer                          | Description                                                                                                                            | Preview                                                                           |
-| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Viewer                          | Description                                                                                                                            | Preview                                                                                   |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | **Log** (`.log`)                | Colored levels (FATAL → TRACE) with whole-line tinting, a raw view, ANSI colors; also device, Go-style and JSON-line logs              | <img src="screenshots/browser/dark/059-viewer-log.png" width="360" alt="Log Viewer">          |
 | **JSON** (`.json`, `.jsonc`)    | Monaco editor + collapsible tree with search and copy; epoch values annotated with their date; download as YAML / XML                  | <img src="screenshots/browser/dark/055-viewer-json.png" width="360" alt="JSON Viewer">        |
 | **JSON Lines** (`.jsonl`)       | Auto-detected column table with level/text/limit filters, plus a raw view; export as other formats (optionally just the filtered rows) | <img src="screenshots/browser/dark/058-viewer-jsonl.png" width="360" alt="JSON Lines Viewer"> |
@@ -40,8 +40,8 @@ Open a raw file in the browser and it's replaced by a rich viewer with syntax hi
 
 Paste or drop text into the popup and it's instantly detected and previewed, each with Copy / Open actions. Past pastes are kept in an **input history** you can reuse.
 
-| Detection                                               | Description                                                                                                            | Preview                                                                                    |
-| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Detection                                               | Description                                                                                                            | Preview                                                                                            |
+| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | **JWT**                                                 | Decoded header/payload, epoch claims (`exp`/`iat`) annotated with their date, per-section Copy, "Open" to view as JSON | <img src="screenshots/browser/dark/051-popup-detect-jwt.png" width="360" alt="JWT">                    |
 | **Date / epoch**                                        | UTC / Local / Relative / Unix(s) / Unix(ms), each copyable                                                             | <img src="screenshots/browser/dark/031-popup-detect-date.png" width="360" alt="Date">                  |
 | **Color**                                               | Any CSS color format, with an OKLCH palette and contrast badges                                                        | <img src="screenshots/browser/dark/032-popup-detect-color.png" width="360" alt="Color">                |
@@ -63,13 +63,14 @@ Paste or drop text into the popup and it's instantly detected and previewed, eac
 | **VOIP / SIP / SDP**                                    | Dial string, SIP message and SDP session previews                                                                      | <img src="screenshots/browser/dark/040-popup-detect-sip.png" width="360" alt="SIP">                    |
 | **PBX event headers**                                   | Decoded headers from call-center/telephony systems                                                                     | <img src="screenshots/browser/dark/041-popup-detect-eventHeaders.png" width="360" alt="Event headers"> |
 | **Invisible characters**                                | Finder & cleaner for zero-width and other hidden characters                                                            | <img src="screenshots/browser/dark/053-popup-detect-invisible.png" width="360" alt="Invisible chars">  |
+| **Google Authenticator export**                         | `otpauth-migration://` link: opens the 2FA dialog and saves its keys                                                   | <img src="screenshots/browser/dark/054-popup-detect-otpMigration.png" width="360" alt="2FA migration"> |
 
 ### Standalone tools
 
 Opened from the popup as their own tab.
 
-| Tool                         | Description                                                                                            | Preview                                                                                 |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- |
+| Tool                         | Description                                                                                            | Preview                                                                                         |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | **Diff Compare**             | Side-by-side or unified diff of two files/pastes, JSON-aware `Sort Keys`/`Smart Format`, per-side info | <img src="screenshots/browser/dark/090-tool-diff-filled.png" width="360" alt="Diff Compare">        |
 | **Safe Password Generator**  | Length 8-128 and character sets, `crypto.getRandomValues`-backed, copy-to-clipboard                    | <img src="screenshots/browser/dark/075-tool-password.png" width="360" alt="Password Generator">     |
 | **Bcrypt Hash/Verify**       | Hash generation (salt cost 4-15) and password/hash verification                                        | <img src="screenshots/browser/dark/076-tool-bcrypt-filled.png" width="360" alt="Bcrypt">            |
@@ -81,15 +82,16 @@ Opened from the popup as their own tab.
 
 ### Popup features
 
-| Feature                | Description                                                                                                                             | Preview                                                                                                      |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| **WebStorage Viewer**  | Browse a page's Local Storage, Session Storage, Cookies and IndexedDB; JSON values as an expandable tree; export as JSON                | <img src="screenshots/browser/dark/010-popup-feature-web-storage-local-storage-filled.png" width="360" alt="WebStorage"> |
-| **Tech-stack detect**  | Scan the current tab for frameworks, CMS and analytics platforms                                                                        | <img src="screenshots/browser/dark/021-popup-feature-detect-techstack-filled.png" width="360" alt="Tech stack">          |
-| **Share**              | Share any file to popular paste/snippet services or a custom endpoint, with an instant preview when opening one of your own share links | <img src="screenshots/browser/dark/004-popup-feature-shared-files-filled.png" width="360" alt="Shared files">            |
-| **Quick Screenshot**   | Save the current tab's visible area as a PNG in one click                                                                               | <img src="screenshots/browser/dark/019-popup-feature-screenshot-visible-page.png" width="360" alt="Screenshot">          |
-| **Keyboard shortcuts** | Customizable shortcuts for your most-used actions, with a Settings tab to view and rebind them                                          | <img src="screenshots/browser/dark/029-popup-feature-settings-shortcuts.png" width="360" alt="Shortcuts">                |
-| **Web tools shortcut** | Quick links to handy external tools                                                                                                     | <img src="screenshots/browser/dark/025-popup-feature-recommend-web-tools.png" width="360" alt="Web tools">               |
-| **60+ color themes**   | Match your favorite editor; synced across tabs                                                                                          | <img src="screenshots/browser/dark/026-popup-feature-settings-interface.png" width="360" alt="Themes">                   |
+| Feature                | Description                                                                                                                               | Preview                                                                                                              |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **WebStorage Viewer**  | Browse a page's Local Storage, Session Storage, Cookies and IndexedDB; JSON values as an expandable tree; export as JSON                  | <img src="screenshots/browser/dark/010-popup-feature-web-storage-local-storage-filled.png" width="360" alt="WebStorage"> |
+| **Tech-stack detect**  | Scan the current tab for frameworks, CMS and analytics platforms                                                                          | <img src="screenshots/browser/dark/021-popup-feature-detect-techstack-filled.png" width="360" alt="Tech stack">          |
+| **Share**              | Share any file to popular paste/snippet services or a custom endpoint, with an instant preview when opening one of your own share links   | <img src="screenshots/browser/dark/004-popup-feature-shared-files-filled.png" width="360" alt="Shared files">            |
+| **Quick Screenshot**   | Save the current tab's visible area as a PNG in one click                                                                                 | <img src="screenshots/browser/dark/019-popup-feature-screenshot-visible-page.png" width="360" alt="Screenshot">          |
+| **2FA codes**          | Save authenticator keys (QR import/share, optional PIN lock, synced with your browser account) and see live one-time codes; click to copy | <img src="screenshots/browser/dark/008-popup-feature-otp-filled.png" width="360" alt="2FA codes">                        |
+| **Keyboard shortcuts** | Customizable shortcuts for your most-used actions, with a Settings tab to view and rebind them                                            | <img src="screenshots/browser/dark/029-popup-feature-settings-shortcuts.png" width="360" alt="Shortcuts">                |
+| **Web tools shortcut** | Quick links to handy external tools                                                                                                       | <img src="screenshots/browser/dark/025-popup-feature-recommend-web-tools.png" width="360" alt="Web tools">               |
+| **60+ color themes**   | Match your favorite editor; synced across tabs                                                                                            | <img src="screenshots/browser/dark/026-popup-feature-settings-interface.png" width="360" alt="Themes">                   |
 
 ### Add-ons menu
 
