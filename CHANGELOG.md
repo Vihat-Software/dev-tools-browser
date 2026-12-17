@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.36.1]
+
+### Changed
+
+- Web storage, IndexedDB, the tech-stack detector and the 2FA dialog show a skeleton while loading instead of plain text.
+- Skeletons stay visible for at least a quarter of a second, so fast results no longer flash.
+
+### Fixed
+
+- Web storage: the popup no longer freezes when a page has a lot of large storage entries, and switching tabs responds right away.
+- Web storage: an entry's JSON is only parsed when you open it.
+
+## [1.36.0]
+
+### Added
+
+- 2FA codes: a new header dialog that keeps your authenticator keys and shows their live one-time codes (click to copy).
+- Add keys by dropping or choosing a QR image from an authenticator export, or by typing a key or `otpauth://` link.
+- Optional PIN lock that encrypts the saved keys, with a shuffled number pad that unlocks as soon as the PIN length is entered.
+- Edit mode to drag keys into order or remove them, and a share mode that turns selected keys into a QR code you can copy or download.
+- Pasting an `otpauth-migration://` link into the popup input opens the 2FA dialog and saves its keys.
+- Keys sync with your browser account.
+
 ## [1.35.12]
 
 ### Fixed
