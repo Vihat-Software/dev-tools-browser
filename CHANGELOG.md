@@ -5,6 +5,40 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.38.3]
+
+### Added
+
+- Viewer: Word documents get an Outline panel listing their headings; click one to jump to it.
+
+## [1.38.2]
+
+### Fixed
+
+- Viewer: RTF, Word, Excel and PowerPoint previews now follow the dark theme instead of staying bright white.
+
+## [1.38.1]
+
+### Added
+
+- Viewer: open Rich Text (.rtf) files as a formatted document (fonts, colors, highlights, shading), with a Source tab.
+
+## [1.38.0]
+
+### Added
+
+- Viewer: preview Word (.docx), Excel (.xlsx, .xls), PowerPoint (.pptx) and PDF files by dropping them on the popup or the viewer page. PowerPoint and PDF show a thumbnail panel and step through slides/pages with the mouse wheel and arrow keys, all four formats have a Print button, PowerPoint has a Presentation mode (optional auto-advance), and spreadsheets support column resizing, overflowing text and cell comments. Zoom replaces the font size for these files. Everything is rendered locally.
+
+## [1.37.1]
+
+### Fixed
+
+- Popup: Page assets now also scans inside iframes and lists videos and streams (.m3u8, .mpd, .mp4) requested inside them.
+- Popup: Page assets shows a skeleton on each item while its preview loads, and previews/downloads images that the CDN refuses to serve to the popup (hotlink protection, Cloudflare) by fetching them through the page.
+- Popup: Page assets finds more CSS images — `::before`/`::after`, `image-set()`, mask and list-style images, shadow DOM — and scans up to 8000 elements.
+- Popup: Page assets remembers the last tab, and each tab's scroll position while you switch tabs.
+- Popup: Page assets download errors now say why (e.g. "403 Forbidden", "Network error") instead of a bare status code, and a zip with failures lists the causes.
+
 ## [1.37.0]
 
 ### Added
