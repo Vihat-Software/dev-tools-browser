@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.38.5]
+
+### Added
+
+- Viewer: Error Lens shows each line's most severe error, warning or info inline after its text, with a tinted line. Problem squiggles now also show in the read-only viewer editors. Turn it off in Settings → Interface (Inline diagnostics).
+
+## [1.38.4]
+
+### Added
+
+- Viewer: code is now easier to read in the editor. Comments are colored by their leading tag (`!` `?` `*` `//` `todo`), `TODO:` and `FIXME:` are highlighted, colors (hex, rgb, hsl, names, variables) are painted behind their text, and data-URI and inline `<svg>` images show a thumbnail in the gutter and on hover. Each can be turned off in Settings → Interface; loading remote image links is off by default.
+
+### Changed
+
+- Viewer: the gutter image preview now opens a larger, scaled-up image on hover, and remote image links now show in that hover when "Also load remote image URLs" is on.
+- Viewer: inline `<svg>` written as JSX/TSX (`strokeWidth={2}`, `className`, …) now gets a gutter preview.
+
 ## [1.38.3]
 
 ### Added
