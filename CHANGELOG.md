@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.38.7]
+
+### Added
+
+- New Image Frame tool: drop, paste or choose an image, put it on a gradient, solid or transparent background with padding, rounded corners and a shadow, then copy or download it as PNG, JPEG or WebP.
+
+## [1.38.6]
+
+### Fixed
+
+- Markdown preview: inline `code` text uses the normal text color, so it stays readable in light themes.
+
 ## [1.38.5]
 
 ### Added

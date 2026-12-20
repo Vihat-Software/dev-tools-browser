@@ -33,7 +33,7 @@ Open a raw file in the browser and it's replaced by a rich viewer with syntax hi
 | **HTML** (`.html`)              | Monaco source view with a beautified/raw toggle                                                                                        | <img src="screenshots/browser/dark/065-viewer-html.png" width="360" alt="HTML Viewer">        |
 | **SVG** (`.svg`)                | Rendered preview; download as PNG / JPG / WebP at a custom size                                                                        | <img src="screenshots/browser/dark/069-viewer-svg.png" width="360" alt="SVG Viewer">          |
 | **Lottie** (`.json`, `.lottie`) | Animated preview, multi-format download                                                                                                | <img src="screenshots/browser/dark/083-viewer-lottie.png" width="360" alt="Lottie Viewer">    |
-| **HAR** (`.har`)                | Browse a capture's requests; drop a file on the popup or the viewer page                                                               | <img src="screenshots/browser/dark/103-tool-har-filled.png" width="360" alt="HAR Viewer">     |
+| **HAR** (`.har`)                | Browse a capture's requests; drop a file on the popup or the viewer page                                                               | <img src="screenshots/browser/dark/105-tool-har-filled.png" width="360" alt="HAR Viewer">     |
 | **Code & data**                 | `.js` `.jsx` `.ts` `.tsx` `.css` `.yaml`/`.yml` `.xml` `.sql` `.graphql`/`.gql` with syntax highlighting, and XML/YAML → JSON download | <img src="screenshots/browser/dark/071-viewer-yaml.png" width="360" alt="YAML Viewer">        |
 
 ### Popup auto-detect
@@ -69,16 +69,17 @@ Paste or drop text into the popup and it's instantly detected and previewed, eac
 
 Opened from the popup as their own tab.
 
-| Tool                         | Description                                                                                            | Preview                                                                                         |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| **Diff Compare**             | Side-by-side or unified diff of two files/pastes, JSON-aware `Sort Keys`/`Smart Format`, per-side info | <img src="screenshots/browser/dark/107-tool-diff-filled.png" width="360" alt="Diff Compare">        |
-| **Safe Password Generator**  | Length 8-128 and character sets, `crypto.getRandomValues`-backed, copy-to-clipboard                    | <img src="screenshots/browser/dark/092-tool-password.png" width="360" alt="Password Generator">     |
-| **Bcrypt Hash/Verify**       | Hash generation (salt cost 4-15) and password/hash verification                                        | <img src="screenshots/browser/dark/093-tool-bcrypt-filled.png" width="360" alt="Bcrypt">            |
-| **AES Encrypt/Decrypt/Hash** | AES/DES/TripleDES/Rabbit/RC4 ciphers plus MD5/SHA1/SHA256/SHA512 hashes                                | <img src="screenshots/browser/dark/095-tool-cryptojs-filled.png" width="360" alt="Encrypt/Decrypt"> |
-| **Code Formatter**           | JS/CSS/HTML Beautify + Minify + JS Obfuscate (full options) in a 3-column layout with drag-and-drop    | <img src="screenshots/browser/dark/105-tool-format-filled.png" width="360" alt="Code Formatter">    |
-| **Cookies Viewer**           | Browse and inspect cookies                                                                             | <img src="screenshots/browser/dark/101-tool-cookies-filled.png" width="360" alt="Cookies Viewer">   |
-| **QR Code tool**             | Generate a styled QR code, or scan one from an image, your camera, or the page itself                  | <img src="screenshots/browser/dark/097-tool-qrcode-filled.png" width="360" alt="QR Code">           |
-| **Public Avatar Checker**    | Look up a profile by email or hash: avatar, bio, verified accounts, links, photo gallery               | <img src="screenshots/browser/dark/099-tool-gravatar-filled.png" width="360" alt="Avatar Checker">  |
+| Tool                         | Description                                                                                                         | Preview                                                                                         |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| **Diff Compare**             | Side-by-side or unified diff of two files/pastes, JSON-aware `Sort Keys`/`Smart Format`, per-side info              | <img src="screenshots/browser/dark/109-tool-diff-filled.png" width="360" alt="Diff Compare">        |
+| **Safe Password Generator**  | Length 8-128 and character sets, `crypto.getRandomValues`-backed, copy-to-clipboard                                 | <img src="screenshots/browser/dark/092-tool-password.png" width="360" alt="Password Generator">     |
+| **Bcrypt Hash/Verify**       | Hash generation (salt cost 4-15) and password/hash verification                                                     | <img src="screenshots/browser/dark/093-tool-bcrypt-filled.png" width="360" alt="Bcrypt">            |
+| **AES Encrypt/Decrypt/Hash** | AES/DES/TripleDES/Rabbit/RC4 ciphers plus MD5/SHA1/SHA256/SHA512 hashes                                             | <img src="screenshots/browser/dark/095-tool-cryptojs-filled.png" width="360" alt="Encrypt/Decrypt"> |
+| **Code Formatter**           | JS/CSS/HTML Beautify + Minify + JS Obfuscate (full options) in a 3-column layout with drag-and-drop                 | <img src="screenshots/browser/dark/107-tool-format-filled.png" width="360" alt="Code Formatter">    |
+| **Cookies Viewer**           | Browse and inspect cookies                                                                                          | <img src="screenshots/browser/dark/103-tool-cookies-filled.png" width="360" alt="Cookies Viewer">   |
+| **QR Code tool**             | Generate a styled QR code, or scan one from an image, your camera, or the page itself                               | <img src="screenshots/browser/dark/097-tool-qrcode-filled.png" width="360" alt="QR Code">           |
+| **Public Avatar Checker**    | Look up a profile by email or hash: avatar, bio, verified accounts, links, photo gallery                            | <img src="screenshots/browser/dark/101-tool-gravatar-filled.png" width="360" alt="Avatar Checker">  |
+| **Image Frame**              | Drop or paste an image, add a gradient/solid background, padding, rounded corners and shadow, then copy or download | <img src="screenshots/browser/dark/099-tool-image-frame-filled.png" width="360" alt="Image Frame">  |
 
 ### Popup features
 
