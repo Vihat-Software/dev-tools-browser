@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.38.9]
+
+### Added
+
+- Dates like `January 3, 2027 at 4pm` or `January 3, 2027 at 4pm PT` are now detected. The time zone can be an abbreviation (`PT`), an offset (`UTC+7`) or a zone name (`Europe/London`).
+
+### Fixed
+
+- Selection Assist: the icon and preview card now display correctly on sites whose own styles or layout used to distort, shift or hide them, including zoomed pages and pop-up dialogs.
+- Selection Assist: hovering a value in the preview card now keeps its tooltip open instead of flashing it.
+- Selection Assist: text in the preview card no longer looks slightly blurry when it first opens.
+
 ## [1.38.8]
 
 - Comment tags: a quoted glob like `'**/*.ts'` no longer starts a fake block comment, so later lines (e.g. one starting with `//`) are not struck through or recolored by mistake.
