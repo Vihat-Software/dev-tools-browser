@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.38.10]
+
+### Added
+
+- CSV, TSV and JSON Lines tables: group rows by a column, with a row count per group.
+
+### Fixed
+
+- Pressing Esc now closes dialogs, such as the JSON view of a JSON Lines row, confirmations and the 2FA pop-ups.
+- CSV, TSV and JSON Lines tables: the row-number column is hidden when the first column already numbers the rows.
+- Color highlighting no longer treats the start of a dotted number like `#192.168.2.5` as a color.
+
 ## [1.38.9]
 
 ### Added
